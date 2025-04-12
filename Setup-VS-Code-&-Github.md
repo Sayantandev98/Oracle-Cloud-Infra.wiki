@@ -49,10 +49,10 @@ Select the wiki option from the tab
 ![image](https://github.com/user-attachments/assets/a215cffe-bdcc-4d21-8bb1-9ad5394a66f7)
 
 
-Click on Add File -> Create new File ->
+Click on Create new Page ->
 
 
-![image](https://github.com/user-attachments/assets/0ddda393-9caf-40ef-b90b-9c850bd21fbc)
+![image](https://github.com/user-attachments/assets/f55b9e43-0fc5-474f-b49d-8c4ee1f530a7)
 
 
 Rename the file and Commit to Save changes
