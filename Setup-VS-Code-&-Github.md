@@ -2,9 +2,17 @@
 
 
 Go to https://code.visualstudio.com/download
+
+
 Open installer.exe and agree the terms and conditions and finish the setup
+
+
 Open VScode
+
+
 Search and install Github copilot from extensions menu
+
+
 ![image](https://github.com/user-attachments/assets/8b5b4391-8668-4eaf-8fca-61656367ff75)
 Click sign in with github
 ![image](https://github.com/user-attachments/assets/72ddb5ca-948e-462d-8dc6-574bcb654d34)
