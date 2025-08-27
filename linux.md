@@ -8,7 +8,17 @@ pwd
 
 <img width="359" height="82" alt="image" src="https://github.com/user-attachments/assets/9e0125ee-203f-45e5-8a51-2e1549af5f5f" />
 
+---
+
 2. By entering one command change your path to `/`
+
+```
+cd /
+```
+
+<img width="241" height="71" alt="image" src="https://github.com/user-attachments/assets/97feed8d-7bad-4ef2-812b-14cbb2b8f869" />
+
+---
 3. Again change your path to `/home/ec2-user`
 4. Create a directory with your **first name**
 5. Create a directory along with subdirectory
